@@ -24,7 +24,7 @@ nssm.exe set "Valheim Game Server Updater" Type SERVICE_WIN32_OWN_PROCESS
 
 _game_service_install.cmd
 nssm.exe install "Valheim Game Server" "C:\Server-Games\valheimserver\valheim_server.exe "
-nssm.exe set "Valheim Game Server" AppParameters ^"-nographics -batchmode -name ^\^"EPGames420^\^" -port 2456 -world ^\^"KachiWorld^\^" -password ^\^"Kommran!^\^" -public 1^"
+nssm.exe set "Valheim Game Server" AppParameters ^"-nographics -batchmode -name ^\^"ValheimGamers^\^" -port 2456 -world ^\^"ValheimWorld^\^" -password ^\^"password123!^\^" -public 1^"
 nssm.exe set "Valheim Game Server" AppDirectory C:\Server-Games\valheimserver
 nssm.exe set "Valheim Game Server" AppExit Default Restart
 nssm.exe set "Valheim Game Server" AppStdout C:\ftp\marvin.redmann\valheim.game.out.log
